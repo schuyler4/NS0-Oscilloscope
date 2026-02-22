@@ -176,8 +176,8 @@ void arm_sampler(void)
     else
     {
         adc_init();
-        adc_gpio_init(26);
-        adc_select_input(0);
+        adc_gpio_init(ADC_PIN);
+        adc_select_input(ADC_INPUT);
 
         adc_fifo_setup(true, true, 1, false, true);
         if(clk_div == 1)

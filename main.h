@@ -11,7 +11,12 @@
 #define SAMPLE_BIT_MASK 0xFF
 #define SAMPLE_COUNT 16384
 
+// Calibration pulse train is on pin GP14, Pico pin 19
 #define CAL_PIN 14
+// ADC is on GP26, Pico pin 31
+#define ADC_PIN 26
+// ADC block is ADC0
+#define ADC_INPUT 0
 
 #define PWM_HIGH_COUNT 32770
 #define PWM_CLK_DIV 2
